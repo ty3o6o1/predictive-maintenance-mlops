@@ -1,4 +1,0 @@
-[core]
-    remote = yerel_depo
-['remote "yerel_depo"']
-    url = C:\dvc-storage
