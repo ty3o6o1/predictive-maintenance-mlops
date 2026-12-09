@@ -1,0 +1,40 @@
+artifact_path: mlflow-artifacts:/1/models/m-ce8686627e2f41ef8cf48912248432b0/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-ce8686627e2f41ef8cf48912248432b0
+model_size_bytes: 8675284
+model_uuid: m-ce8686627e2f41ef8cf48912248432b0
+prompts: null
+run_id: a42e55b0f8f9490b9e4cfa9a7a7810b7
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "type", "required": true}, {"type": "double",
+    "name": "air_temperature", "required": true}, {"type": "double", "name": "process_temperature",
+    "required": true}, {"type": "long", "name": "rotational_speed", "required": true},
+    {"type": "double", "name": "torque", "required": true}, {"type": "long", "name":
+    "tool_wear", "required": true}, {"type": "double", "name": "power_w", "required":
+    true}, {"type": "double", "name": "temp_diff_k", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-07 11:21:56.184654'
